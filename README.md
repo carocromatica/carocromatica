@@ -28,9 +28,8 @@
 <p align="center"><i>Curiosa por naturaleza, diseñadora por profesión.</i></p>
 
 <p align="center">
-  <a href="https://cromatia.com">cromatia.com</a> ·
+  <a href="https://cromatia.cl">cromatia.cl</a> ·
   <a href="https://www.behance.net/carocromatica">Behance</a> ·
-  <a href="mailto:hola@cromatia.com">hola@cromatia.com</a>
 </p>
 
 <img src="ola-abajo.svg" alt="" width="100%">
